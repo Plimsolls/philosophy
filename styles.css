@@ -160,6 +160,24 @@ img { display: block; max-width: 100%; }
 .footer__top:hover { color: var(--accent-dark); }
 
 /* ====================================================== */
+/*  Появление при скролле                                 */
+/*  Скрытое состояние включается только скриптом          */
+/*  (.js-reveal) и только без prefers-reduced-motion.     */
+/* ====================================================== */
+@media (prefers-reduced-motion: no-preference) {
+  .js-reveal .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity .55s ease, transform .55s ease;
+    will-change: opacity, transform;
+  }
+  .js-reveal .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ====================================================== */
 /*  Адаптив                                               */
 /* ====================================================== */
 

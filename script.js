@@ -36,4 +36,31 @@
       target.focus({ preventScroll: true });
     });
   });
+
+  // Появление карточек при первом скролле
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var revealItems = document.querySelectorAll(".reveal");
+
+  if (!reduceMotion && "IntersectionObserver" in window && revealItems.length) {
+    document.documentElement.classList.add("js-reveal");
+
+    // Каскад: задержка по позиции элемента среди соседей в той же группе
+    var indexInGroup = new Map();
+    revealItems.forEach(function (el) {
+      var n = indexInGroup.get(el.parentNode) || 0;
+      el.style.transitionDelay = Math.min(n * 70, 280) + "ms";
+      indexInGroup.set(el.parentNode, n + 1);
+    });
+
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+
+    revealItems.forEach(function (el) { observer.observe(el); });
+  }
 })();
