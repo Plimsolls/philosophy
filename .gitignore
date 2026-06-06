@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Редакторы
+.vscode/
+.idea/
+
+# Логи
+*.log
