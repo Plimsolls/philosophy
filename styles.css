@@ -5,7 +5,7 @@
   --border: #DCD8CB;
   --text: #2D2926;
   --text-muted: #5E5954;
-  --accent: #7D6B3D;
+  --accent: #6E5E34; /* немного темнее макетного #7D6B3D — для контраста AA на мелких метках */
   --accent-dark: #4A3F24;
   --radius: 4px;
   --maxw: 1100px;
@@ -16,7 +16,7 @@
   --dark-lead: #B8B2A6;
   --dark-kicker: #C9A96E;
   --dark-author: #D4CFC4;
-  --dark-source: #8A8478;
+  --dark-source: #9E988B; /* немного светлее макетного #8A8478 — для контраста AA на тёмном фоне */
   --dark-divider: #4A4540;
 
   --font-head: "Playfair Display", Georgia, serif;
