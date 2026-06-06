@@ -1,0 +1,3989 @@
+{
+  "version": "2.13",
+  "children": [
+    {
+      "type": "frame",
+      "id": "AcKhF",
+      "x": 0,
+      "y": 0,
+      "name": "Benefit Card",
+      "reusable": true,
+      "width": 340,
+      "fill": "$bg",
+      "cornerRadius": 4,
+      "stroke": "$border",
+      "strokeWidth": 1,
+      "strokeAlignment": "inner",
+      "layout": "vertical",
+      "gap": 10,
+      "padding": [
+        28,
+        24
+      ],
+      "children": [
+        {
+          "type": "text",
+          "id": "pzDqB",
+          "name": "Emoji",
+          "fill": "$fg",
+          "content": "🔍",
+          "fontFamily": "Inter",
+          "fontSize": 26,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "V7ILG",
+          "name": "Title",
+          "fill": "$fg",
+          "content": "Заголовок",
+          "lineHeight": 1.3,
+          "fontFamily": "Playfair Display",
+          "fontSize": 20,
+          "fontWeight": "700"
+        },
+        {
+          "type": "text",
+          "id": "x5nzOy",
+          "name": "Description",
+          "fill": "$fg-muted",
+          "textGrowth": "fixed-width",
+          "width": "fill_container",
+          "content": "Описание преимущества.",
+          "lineHeight": 1.6,
+          "fontFamily": "Geist",
+          "fontSize": 15,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "RvwN3",
+      "x": 0,
+      "y": -360,
+      "name": "Philosopher Card",
+      "reusable": true,
+      "width": 520,
+      "fill": "$bg",
+      "cornerRadius": 4,
+      "stroke": "$border",
+      "strokeWidth": 1,
+      "strokeAlignment": "inner",
+      "layout": "vertical",
+      "gap": 14,
+      "padding": 28,
+      "children": [
+        {
+          "type": "frame",
+          "id": "jJNfc",
+          "name": "Name Row",
+          "width": "fill_container",
+          "gap": 12,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "z1yofm",
+              "name": "Name",
+              "fill": "$fg",
+              "content": "Сократ",
+              "fontFamily": "Playfair Display",
+              "fontSize": 22,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "N4Qhj",
+              "name": "Era",
+              "fill": "$fg-muted",
+              "content": "Афины, V в. до н. э.",
+              "fontFamily": "Geist Mono",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "BeeY0",
+          "name": "Idea",
+          "fill": "$fg",
+          "textGrowth": "fixed-width",
+          "width": "fill_container",
+          "content": "Задавай вопросы и не принимай ничего на веру.",
+          "lineHeight": 1.6,
+          "fontFamily": "Geist",
+          "fontSize": 15,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "rectangle",
+          "id": "gkDP0",
+          "name": "Divider",
+          "fill": "$border",
+          "width": "fill_container",
+          "height": 1
+        },
+        {
+          "type": "frame",
+          "id": "V1n7kE",
+          "name": "Today Wrap",
+          "width": "fill_container",
+          "children": [
+            {
+              "type": "text",
+              "id": "h4qcm",
+              "name": "Today Label",
+              "fill": "$accent",
+              "content": "Сегодня: ",
+              "lineHeight": 1.6,
+              "fontFamily": "Geist",
+              "fontSize": 14,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "mt2Tg",
+              "name": "Today Text",
+              "fill": "$fg-muted",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "пример применения.",
+              "lineHeight": 1.6,
+              "fontFamily": "Geist",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "G8ARP",
+      "x": 600,
+      "y": -360,
+      "name": "Desktop",
+      "clip": true,
+      "width": 1440,
+      "fill": "$bg",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "zFMKV",
+          "name": "Header",
+          "width": "fill_container",
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "kGS5v",
+              "name": "Header Inner",
+              "width": 1100,
+              "padding": [
+                18,
+                0
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "NAKlv",
+                  "name": "Logo",
+                  "fill": "$fg",
+                  "content": "Зачем философия",
+                  "fontFamily": "Playfair Display",
+                  "fontSize": 20,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "g9TCZ",
+                  "name": "Nav",
+                  "gap": 32,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xOnkf",
+                      "name": "Зачем это вам",
+                      "fill": "$fg-muted",
+                      "content": "Зачем это вам",
+                      "fontFamily": "Geist",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RdrDF",
+                      "name": "Главные идеи",
+                      "fill": "$fg-muted",
+                      "content": "Главные идеи",
+                      "fontFamily": "Geist",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "cKc8g",
+                      "name": "Философы",
+                      "fill": "$fg-muted",
+                      "content": "Философы",
+                      "fontFamily": "Geist",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Kl0D1",
+                      "name": "Современники",
+                      "fill": "$fg-muted",
+                      "content": "Современники",
+                      "fontFamily": "Geist",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "hmNqN",
+                      "name": "С чего начать",
+                      "fill": "$fg-muted",
+                      "content": "С чего начать",
+                      "fontFamily": "Geist",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rectangle",
+          "id": "ohaN4",
+          "name": "Header Line",
+          "fill": "$border",
+          "width": "fill_container",
+          "height": 1
+        },
+        {
+          "type": "frame",
+          "id": "aVzWt",
+          "name": "Hero Section",
+          "width": "fill_container",
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Y6R4r",
+              "name": "Hero Inner",
+              "width": 1100,
+              "layout": "vertical",
+              "padding": [
+                96,
+                0,
+                72,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Q69YHh",
+                  "name": "Hero Title",
+                  "fill": "$fg",
+                  "textGrowth": "fixed-width",
+                  "width": 900,
+                  "content": "Философия — инструмент\nдля жизни, а не пыльный учебник",
+                  "lineHeight": 1.12,
+                  "fontFamily": "Playfair Display",
+                  "fontSize": 64,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "kzpsv",
+                  "name": "Hero Sub Spacer",
+                  "layout": "vertical",
+                  "padding": [
+                    20,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TUBEp",
+                      "name": "Hero Subtitle",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": 600,
+                      "content": "Простые идеи великих мыслителей, которые помогают принимать решения, меньше тревожиться и яснее думать — каждый день.",
+                      "lineHeight": 1.65,
+                      "fontFamily": "Geist",
+                      "fontSize": 18,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "DEb8c",
+                  "name": "Hero CTA Spacer",
+                  "padding": [
+                    36,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "a0SWA0",
+                      "name": "CTA Button",
+                      "fill": "$accent",
+                      "cornerRadius": 4,
+                      "padding": [
+                        14,
+                        32
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "VZkYf",
+                          "name": "CTA Label",
+                          "fill": "$white",
+                          "content": "С чего начать",
+                          "fontFamily": "Geist",
+                          "fontSize": 15,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "j8VYT",
+          "name": "Hero Photo Wrap",
+          "width": "fill_container",
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "yLogE",
+              "name": "Hero Photo Inner",
+              "width": 1100,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "E6Wmbv",
+                  "name": "Hero Photo",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "ghisini",
+                    "link": "https://unsplash.com/@ghisini",
+                    "author": "Dario Ghisini"
+                  },
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 420,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1765814735321-5bab346e83bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODA3NjgwNzh8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "EBwMN",
+          "name": "Benefits Section",
+          "width": "fill_container",
+          "fill": "$surface",
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "I1hZJP",
+              "name": "Benefits Inner",
+              "width": 1100,
+              "layout": "vertical",
+              "gap": 14,
+              "padding": [
+                80,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "a70Zx",
+                  "name": "Benefits Kicker",
+                  "fill": "$accent",
+                  "content": "ПРЕИМУЩЕСТВА",
+                  "fontFamily": "Geist Mono",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "Azyw4",
+                  "name": "Benefits Title",
+                  "fill": "$fg",
+                  "content": "Зачем это вам",
+                  "lineHeight": 1.15,
+                  "fontFamily": "Playfair Display",
+                  "fontSize": 42,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "dzdsn",
+                  "name": "Benefits Lead",
+                  "fill": "$fg-muted",
+                  "textGrowth": "fixed-width",
+                  "width": 580,
+                  "content": "Философия — это набор рабочих инструментов мышления. Вот что они дают в обычной жизни.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Geist",
+                  "fontSize": 17,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "AZLhB",
+                  "name": "Benefits Grid",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": [
+                    20,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "qKpkK",
+                      "name": "Benefits Row 1",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "id": "PWC5A",
+                          "type": "ref",
+                          "ref": "AcKhF",
+                          "name": "Критическое мышление",
+                          "width": "fill_container",
+                          "descendants": {
+                            "pzDqB": {
+                              "content": "🔍"
+                            },
+                            "V7ILG": {
+                              "content": "Критическое мышление"
+                            },
+                            "x5nzOy": {
+                              "content": "Учитесь замечать манипуляции, фейки и слабые аргументы."
+                            }
+                          }
+                        },
+                        {
+                          "id": "yxdUl",
+                          "type": "ref",
+                          "ref": "AcKhF",
+                          "name": "Уверенные решения",
+                          "width": "fill_container",
+                          "descendants": {
+                            "pzDqB": {
+                              "content": "🧭"
+                            },
+                            "V7ILG": {
+                              "content": "Уверенные решения"
+                            },
+                            "x5nzOy": {
+                              "content": "Простые методы, чтобы выбирать без вечных метаний."
+                            }
+                          }
+                        },
+                        {
+                          "id": "vZnFc",
+                          "type": "ref",
+                          "ref": "AcKhF",
+                          "name": "Меньше тревоги",
+                          "width": "fill_container",
+                          "descendants": {
+                            "pzDqB": {
+                              "content": "🌿"
+                            },
+                            "V7ILG": {
+                              "content": "Меньше тревоги"
+                            },
+                            "x5nzOy": {
+                              "content": "Отделять то, что в вашей власти, от того, что нет."
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hXvQn",
+                      "name": "Benefits Row 2",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "id": "Gl8m0",
+                          "type": "ref",
+                          "ref": "AcKhF",
+                          "name": "Сильный аргумент в споре",
+                          "width": "fill_container",
+                          "descendants": {
+                            "pzDqB": {
+                              "content": "💬"
+                            },
+                            "V7ILG": {
+                              "content": "Сильный аргумент в споре"
+                            },
+                            "x5nzOy": {
+                              "content": "Говорить по существу, а не на эмоциях."
+                            }
+                          }
+                        },
+                        {
+                          "id": "R3FhQ9",
+                          "type": "ref",
+                          "ref": "AcKhF",
+                          "name": "Поиск смысла",
+                          "width": "fill_container",
+                          "descendants": {
+                            "pzDqB": {
+                              "content": "🎯"
+                            },
+                            "V7ILG": {
+                              "content": "Поиск смысла"
+                            },
+                            "x5nzOy": {
+                              "content": "Понять, что для вас по-настоящему важно."
+                            }
+                          }
+                        },
+                        {
+                          "id": "XgZqk",
+                          "type": "ref",
+                          "ref": "AcKhF",
+                          "name": "Полезные привычки",
+                          "width": "fill_container",
+                          "descendants": {
+                            "pzDqB": {
+                              "content": "🧱"
+                            },
+                            "V7ILG": {
+                              "content": "Полезные привычки"
+                            },
+                            "x5nzOy": {
+                              "content": "Как маленькие действия складываются в характер."
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "OchpF",
+          "name": "Ideas Section",
+          "width": "fill_container",
+          "fill": "$bg-alt",
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "JWTMJ",
+              "name": "Ideas Inner",
+              "width": 1100,
+              "layout": "vertical",
+              "gap": 14,
+              "padding": [
+                80,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "m1CX5",
+                  "name": "Ideas Kicker",
+                  "fill": "$accent",
+                  "content": "УЧЕНИЯ",
+                  "fontFamily": "Geist Mono",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "R2Q8P",
+                  "name": "Ideas Title",
+                  "fill": "$fg",
+                  "content": "Главные идеи за 5 минут",
+                  "lineHeight": 1.15,
+                  "fontFamily": "Playfair Display",
+                  "fontSize": 42,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "u67ldZ",
+                  "name": "Ideas Lead",
+                  "fill": "$fg-muted",
+                  "textGrowth": "fixed-width",
+                  "width": 580,
+                  "content": "Шесть направлений философии — коротко и сразу о том, что они дают сегодня.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Geist",
+                  "fontSize": 17,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "ep0r2",
+                  "name": "Ideas List",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": [
+                    16,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "c2Yhxz",
+                      "name": "Idea Стоицизм",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        24,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "in9ao",
+                          "name": "Idea Name 0",
+                          "fill": "$accent",
+                          "content": "Стоицизм",
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 21,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "VkCs7",
+                          "name": "Idea Desc 0",
+                          "fill": "$fg",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Управляй своим отношением к тому, что не можешь изменить.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Geist",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "lXbNW",
+                          "name": "Today 0",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZEUXs",
+                              "name": "TL 0",
+                              "fill": "$accent",
+                              "content": "Сегодня: ",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Geist",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "g929r",
+                              "name": "TT 0",
+                              "fill": "$fg-muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "меньше стресса из-за того, что вне вашего контроля.",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Geist",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "POcqK",
+                      "name": "Idea Div 1",
+                      "fill": "$border",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "L1MAD",
+                      "name": "Idea Эпикурейство",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        24,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "u5tmc",
+                          "name": "Idea Name 1",
+                          "fill": "$accent",
+                          "content": "Эпикурейство",
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 21,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Bsc9c",
+                          "name": "Idea Desc 1",
+                          "fill": "$fg",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Счастье в простом и умеренном, а не в бесконечном потреблении.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Geist",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "rVi6C",
+                          "name": "Today 1",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "O2AUES",
+                              "name": "TL 1",
+                              "fill": "$accent",
+                              "content": "Сегодня: ",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Geist",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "MH7AN",
+                              "name": "TT 1",
+                              "fill": "$fg-muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "здоровое отношение к деньгам, вещам и выгоранию.",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Geist",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "Nvjuo",
+                      "name": "Idea Div 2",
+                      "fill": "$border",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rQhkJ",
+                      "name": "Idea Экзистенциализм",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        24,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "WE4tj",
+                          "name": "Idea Name 2",
+                          "fill": "$accent",
+                          "content": "Экзистенциализм",
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 21,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "OpB63",
+                          "name": "Idea Desc 2",
+                          "fill": "$fg",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Смысл жизни не выдан заранее — его создаёшь сам через выбор.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Geist",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "I9pfyk",
+                          "name": "Today 2",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "o0asC",
+                              "name": "TL 2",
+                              "fill": "$accent",
+                              "content": "Сегодня: ",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Geist",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "iWkR4",
+                              "name": "TT 2",
+                              "fill": "$fg-muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "ответственность за свою жизнь вместо «плыву по течению».",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Geist",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "i102e",
+                      "name": "Idea Div 3",
+                      "fill": "$border",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FolxV",
+                      "name": "Idea Скептицизм",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        24,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "rfI32",
+                          "name": "Idea Name 3",
+                          "fill": "$accent",
+                          "content": "Скептицизм",
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 21,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "oYIYF",
+                          "name": "Idea Desc 3",
+                          "fill": "$fg",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Не принимай на веру — проверяй и сомневайся.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Geist",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "kYKK7",
+                          "name": "Today 3",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "EDaKa",
+                              "name": "TL 3",
+                              "fill": "$accent",
+                              "content": "Сегодня: ",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Geist",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "X9M4D",
+                              "name": "TT 3",
+                              "fill": "$fg-muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "защита от фейков и красивых, но пустых обещаний.",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Geist",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "IGmoP",
+                      "name": "Idea Div 4",
+                      "fill": "$border",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xhYj8",
+                      "name": "Idea Утилитаризм",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        24,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "E8Qi3",
+                          "name": "Idea Name 4",
+                          "fill": "$accent",
+                          "content": "Утилитаризм",
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 21,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Hf8Nc",
+                          "name": "Idea Desc 4",
+                          "fill": "$fg",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Хорош тот поступок, что приносит больше пользы большему числу людей.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Geist",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "HgSIe",
+                          "name": "Today 4",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "r1QK7r",
+                              "name": "TL 4",
+                              "fill": "$accent",
+                              "content": "Сегодня: ",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Geist",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "o8hg7",
+                              "name": "TT 4",
+                              "fill": "$fg-muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "простой ориентир в решениях с последствиями для других.",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Geist",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "Q3wotC",
+                      "name": "Idea Div 5",
+                      "fill": "$border",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bu9Pj",
+                      "name": "Idea Кантианская этика",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        24,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "zOqsb",
+                          "name": "Idea Name 5",
+                          "fill": "$accent",
+                          "content": "Кантианская этика",
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 21,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "fZabF",
+                          "name": "Idea Desc 5",
+                          "fill": "$fg",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Поступай так, чтобы твоё правило годилось для всех.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Geist",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "H4ovO",
+                          "name": "Today 5",
+                          "width": "fill_container",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "pWhcS",
+                              "name": "TL 5",
+                              "fill": "$accent",
+                              "content": "Сегодня: ",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Geist",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "X0Vet3",
+                              "name": "TT 5",
+                              "fill": "$fg-muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "личный тест на честность: «а что, если так будут делать все?».",
+                              "lineHeight": 1.6,
+                              "fontFamily": "Geist",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "YBOt9",
+          "name": "Philosophers Section",
+          "width": "fill_container",
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "TyYrN",
+              "name": "Phil Inner",
+              "width": 1100,
+              "layout": "vertical",
+              "gap": 14,
+              "padding": [
+                80,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "D5VkEF",
+                  "name": "Phil Kicker",
+                  "fill": "$accent",
+                  "content": "ЯДРО",
+                  "fontFamily": "Geist Mono",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "nbwt2",
+                  "name": "Phil Title",
+                  "fill": "$fg",
+                  "content": "Философы и современность",
+                  "lineHeight": 1.15,
+                  "fontFamily": "Playfair Display",
+                  "fontSize": 42,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "Y8Ouz5",
+                  "name": "Phil Lead",
+                  "fill": "$fg-muted",
+                  "textGrowth": "fixed-width",
+                  "width": 580,
+                  "content": "Восемь мыслителей и их идеи — переведённые на язык сегодняшних задач.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Geist",
+                  "fontSize": 17,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "i5wPkP",
+                  "name": "Phil Grid",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": [
+                    20,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Z3OaFv",
+                      "name": "Phil Row 1",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "id": "MDvbI",
+                          "type": "ref",
+                          "ref": "RvwN3",
+                          "name": "Сократ",
+                          "width": "fill_container",
+                          "descendants": {
+                            "z1yofm": {
+                              "content": "Сократ"
+                            },
+                            "N4Qhj": {
+                              "content": "Афины, V в. до н. э."
+                            },
+                            "BeeY0": {
+                              "content": "Задавай вопросы и не принимай ничего на веру просто потому, что «так говорят»."
+                            },
+                            "h4qcm": {
+                              "content": "Сегодня: "
+                            },
+                            "mt2Tg": {
+                              "content": "перед тем как поверить новости или рекламе, спросите — откуда это известно и кому это выгодно."
+                            }
+                          }
+                        },
+                        {
+                          "id": "BHLpE",
+                          "type": "ref",
+                          "ref": "RvwN3",
+                          "name": "Марк Аврелий",
+                          "width": "fill_container",
+                          "descendants": {
+                            "z1yofm": {
+                              "content": "Марк Аврелий"
+                            },
+                            "N4Qhj": {
+                              "content": "Рим, II в."
+                            },
+                            "BeeY0": {
+                              "content": "Различай, что в твоей власти, а что нет, и трать силы только на первое."
+                            },
+                            "h4qcm": {
+                              "content": "Сегодня: "
+                            },
+                            "mt2Tg": {
+                              "content": "застряли в пробке или задержали рейс — направьте внимание на то, что реально можете сделать."
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Nl4qe",
+                      "name": "Phil Row 2",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "id": "KHHjV",
+                          "type": "ref",
+                          "ref": "RvwN3",
+                          "name": "Эпикур",
+                          "width": "fill_container",
+                          "descendants": {
+                            "z1yofm": {
+                              "content": "Эпикур"
+                            },
+                            "N4Qhj": {
+                              "content": "Афины, IV–III в. до н. э."
+                            },
+                            "BeeY0": {
+                              "content": "Для счастья нужно меньше, чем кажется; радость — в простом."
+                            },
+                            "h4qcm": {
+                              "content": "Сегодня: "
+                            },
+                            "mt2Tg": {
+                              "content": "прежде чем купить вещь «для счастья», спросите — станете ли вы от неё счастливее на самом деле."
+                            }
+                          }
+                        },
+                        {
+                          "id": "WzsJp",
+                          "type": "ref",
+                          "ref": "RvwN3",
+                          "name": "Аристотель",
+                          "width": "fill_container",
+                          "descendants": {
+                            "z1yofm": {
+                              "content": "Аристотель"
+                            },
+                            "N4Qhj": {
+                              "content": "Афины, IV в. до н. э."
+                            },
+                            "BeeY0": {
+                              "content": "Добродетель — это привычка, а не разовый порыв; ищи «золотую середину»."
+                            },
+                            "h4qcm": {
+                              "content": "Сегодня: "
+                            },
+                            "mt2Tg": {
+                              "content": "хотите изменить себя — меняйте маленькие ежедневные действия, а не ждите вдохновения."
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qVyEx",
+                      "name": "Phil Row 3",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "id": "ngnAX",
+                          "type": "ref",
+                          "ref": "RvwN3",
+                          "name": "Сенека",
+                          "width": "fill_container",
+                          "descendants": {
+                            "z1yofm": {
+                              "content": "Сенека"
+                            },
+                            "N4Qhj": {
+                              "content": "Рим, I в."
+                            },
+                            "BeeY0": {
+                              "content": "Время — самый ценный и невосполнимый ресурс, важнее денег."
+                            },
+                            "h4qcm": {
+                              "content": "Сегодня: "
+                            },
+                            "mt2Tg": {
+                              "content": "прежде чем сказать «да» новой задаче, спросите — стоит ли она вашего времени."
+                            }
+                          }
+                        },
+                        {
+                          "id": "WSHfE",
+                          "type": "ref",
+                          "ref": "RvwN3",
+                          "name": "Иммануил Кант",
+                          "width": "fill_container",
+                          "descendants": {
+                            "z1yofm": {
+                              "content": "Иммануил Кант"
+                            },
+                            "N4Qhj": {
+                              "content": "Кёнигсберг, XVIII в."
+                            },
+                            "BeeY0": {
+                              "content": "Поступай так, чтобы твоё правило могло стать законом для всех."
+                            },
+                            "h4qcm": {
+                              "content": "Сегодня: "
+                            },
+                            "mt2Tg": {
+                              "content": "сомневаетесь, честно ли поступаете — представьте, что так делают все: нравится результат?"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jx4jM",
+                      "name": "Phil Row 4",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "id": "n4z83",
+                          "type": "ref",
+                          "ref": "RvwN3",
+                          "name": "Фридрих Ницше",
+                          "width": "fill_container",
+                          "descendants": {
+                            "z1yofm": {
+                              "content": "Фридрих Ницше"
+                            },
+                            "N4Qhj": {
+                              "content": "Германия, XIX в."
+                            },
+                            "BeeY0": {
+                              "content": "Не жди готовых ценностей — создавай свои и прими свою судьбу."
+                            },
+                            "h4qcm": {
+                              "content": "Сегодня: "
+                            },
+                            "mt2Tg": {
+                              "content": "не сравнивайте свою жизнь с чужими лентами — решите сами, что для вас успех."
+                            }
+                          }
+                        },
+                        {
+                          "id": "GERVt",
+                          "type": "ref",
+                          "ref": "RvwN3",
+                          "name": "Альбер Камю",
+                          "width": "fill_container",
+                          "descendants": {
+                            "z1yofm": {
+                              "content": "Альбер Камю"
+                            },
+                            "N4Qhj": {
+                              "content": "Франция, XX в."
+                            },
+                            "BeeY0": {
+                              "content": "Жизнь не имеет готового смысла, но мы создаём его сами через выбор и действие."
+                            },
+                            "h4qcm": {
+                              "content": "Сегодня: "
+                            },
+                            "mt2Tg": {
+                              "content": "чувство бессмысленности — повод не сдаться, а выбрать, ради чего вставать по утрам."
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "nO767",
+          "name": "Quotes Section",
+          "width": "fill_container",
+          "fill": "$fg",
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "rWbBd",
+              "name": "Quotes Inner",
+              "width": 1100,
+              "layout": "vertical",
+              "gap": 14,
+              "padding": [
+                80,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "KbUsu",
+                  "name": "Quotes Kicker",
+                  "fill": "#C9A96E",
+                  "content": "ГОЛОСА",
+                  "fontFamily": "Geist Mono",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "A7Ad4f",
+                  "name": "Quotes Title",
+                  "fill": "$bg",
+                  "content": "Говорят современники",
+                  "lineHeight": 1.15,
+                  "fontFamily": "Playfair Display",
+                  "fontSize": 42,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "eQygR",
+                  "name": "Quotes Lead",
+                  "fill": "#B8B2A6",
+                  "textGrowth": "fixed-width",
+                  "width": 580,
+                  "content": "Что о пользе философии и умения мыслить говорят сегодняшние публичные люди.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Geist",
+                  "fontSize": 17,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "lpkFw",
+                  "name": "Quotes List",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": [
+                    16,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "EfyI7",
+                      "name": "Quote 1",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "padding": [
+                        28,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kkAh3",
+                          "name": "Q Text 1",
+                          "fill": "$bg",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "«Философию нужно не убирать из учебных программ… а наоборот, этому нужно специально учить. Люди должны учиться думать.»",
+                          "lineHeight": 1.4,
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 26,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "MjqRv",
+                          "name": "Q Author 1",
+                          "fill": "#D4CFC4",
+                          "content": "Татьяна Черниговская, нейролингвист, профессор СПбГУ",
+                          "fontFamily": "Geist",
+                          "fontSize": 15,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "E2WB30",
+                          "name": "Q Source 1",
+                          "fill": "#8A8478",
+                          "content": "«Гамбургский счёт» (ОТР)",
+                          "fontFamily": "Geist Mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "I0QAeZ",
+                      "name": "Q Div 1",
+                      "fill": "#4A4540",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "NQgRC",
+                      "name": "Quote 2",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "padding": [
+                        28,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "CgWGF",
+                          "name": "Q Text 2",
+                          "fill": "$bg",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "«Умение думать — это предельно практично.»",
+                          "lineHeight": 1.4,
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 26,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "nKa2a",
+                          "name": "Q Author 2",
+                          "fill": "#D4CFC4",
+                          "content": "Полина Шубина, преподаватель философии (САФУ)",
+                          "fontFamily": "Geist",
+                          "fontSize": 15,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ALMPU",
+                          "name": "Q Source 2",
+                          "fill": "#8A8478",
+                          "content": "Arctic Vector (САФУ), 2021",
+                          "fontFamily": "Geist Mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "WHMp1",
+                      "name": "Q Div 2",
+                      "fill": "#4A4540",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FSL1Z",
+                      "name": "Quote 3",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "padding": [
+                        28,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "A5RG4Q",
+                          "name": "Q Text 3",
+                          "fill": "$bg",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "«Технология в союзе с гуманитарными науками и искусствами даёт результат, от которого поёт сердце.»",
+                          "lineHeight": 1.4,
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 26,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "JExZ9",
+                          "name": "Q Author 3",
+                          "fill": "#D4CFC4",
+                          "content": "Стив Джобс, сооснователь Apple",
+                          "fontFamily": "Geist",
+                          "fontSize": 15,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "TeU4m",
+                          "name": "Q Source 3",
+                          "fill": "#8A8478",
+                          "content": "презентация iPad 2, 2011 (Harvard Business Review)",
+                          "fontFamily": "Geist Mono",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "nJTRG",
+          "name": "Books Section",
+          "width": "fill_container",
+          "fill": "$surface",
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "SAyJq",
+              "name": "Books Inner",
+              "width": 1100,
+              "layout": "vertical",
+              "gap": 14,
+              "padding": [
+                80,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "O1S1Y",
+                  "name": "Books Kicker",
+                  "fill": "$accent",
+                  "content": "ЧТЕНИЕ",
+                  "fontFamily": "Geist Mono",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "X4JP4",
+                  "name": "Books Title",
+                  "fill": "$fg",
+                  "content": "С чего начать",
+                  "lineHeight": 1.15,
+                  "fontFamily": "Playfair Display",
+                  "fontSize": 42,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "ezCcy",
+                  "name": "Books Lead",
+                  "fill": "$fg-muted",
+                  "textGrowth": "fixed-width",
+                  "width": 480,
+                  "content": "Доступные книги для новичков — без академической зауми.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Geist",
+                  "fontSize": 17,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "VRJ8R",
+                  "name": "Books List",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": [
+                    16,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "wrDX3",
+                      "name": "Book 1",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        16,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "OCKsu",
+                          "name": "Book Hdr 1",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "QGHI0",
+                              "name": "Book Name 1",
+                              "fill": "$fg",
+                              "content": "Мир Софии",
+                              "fontFamily": "Geist",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "cCksN",
+                              "name": "Book Author 1",
+                              "fill": "$fg",
+                              "content": " — Юстейн Гордер.",
+                              "fontFamily": "Geist",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "HdOY6",
+                          "name": "Book Desc 1",
+                          "fill": "$fg-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Вся история западной философии в форме увлекательного романа — самое мягкое введение «с нуля».",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Geist",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "mOJJa",
+                      "name": "Book Div 1",
+                      "fill": "$border",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Bvxl2",
+                      "name": "Book 2",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        16,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "bUilF",
+                          "name": "Book Hdr 2",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "duzy9",
+                              "name": "Book Name 2",
+                              "fill": "$fg",
+                              "content": "Краткая история философии",
+                              "fontFamily": "Geist",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "GQRPR",
+                              "name": "Book Author 2",
+                              "fill": "$fg",
+                              "content": " — Найджел Уорбертон.",
+                              "fontFamily": "Geist",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "xdHS4",
+                          "name": "Book Desc 2",
+                          "fill": "$fg-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "40 коротких глав о ключевых философах от Сократа до наших дней.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Geist",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "GwvH6",
+                      "name": "Book Div 2",
+                      "fill": "$border",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SsIV1",
+                      "name": "Book 3",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        16,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "TJzhy",
+                          "name": "Book Hdr 3",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "gCWEk",
+                              "name": "Book Name 3",
+                              "fill": "$fg",
+                              "content": "Философия. Краткий курс",
+                              "fontFamily": "Geist",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "xUr8E",
+                              "name": "Book Author 3",
+                              "fill": "$fg",
+                              "content": " — Пол Клейнман.",
+                              "fontFamily": "Geist",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "f8Trh",
+                          "name": "Book Desc 3",
+                          "fill": "$fg-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Понятный справочник-обзор главных мыслителей, течений и понятий.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Geist",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "LiqtV",
+                      "name": "Book Div 3",
+                      "fill": "$border",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "P60RL",
+                      "name": "Book 4",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        16,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "EncjJ",
+                          "name": "Book Hdr 4",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Y9niqU",
+                              "name": "Book Name 4",
+                              "fill": "$fg",
+                              "content": "Утешение философией",
+                              "fontFamily": "Geist",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "u0cegu",
+                              "name": "Book Author 4",
+                              "fill": "$fg",
+                              "content": " — Ален де Боттон.",
+                              "fontFamily": "Geist",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "S0UKgt",
+                          "name": "Book Desc 4",
+                          "fill": "$fg-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Как идеи философов помогают в реальных трудностях.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Geist",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "Smj04",
+                      "name": "Book Div 4",
+                      "fill": "$border",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "C80pg",
+                      "name": "Book 5",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        16,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Xue9D",
+                          "name": "Book Hdr 5",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Hc9XQ",
+                              "name": "Book Name 5",
+                              "fill": "$fg",
+                              "content": "Как быть стоиком",
+                              "fontFamily": "Geist",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "f5cH2",
+                              "name": "Book Author 5",
+                              "fill": "$fg",
+                              "content": " — Массимо Пильуччи.",
+                              "fontFamily": "Geist",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "voq84",
+                          "name": "Book Desc 5",
+                          "fill": "$fg-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Доступное введение в стоицизм: как управлять эмоциями и спокойнее относиться к жизни.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Geist",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "uN4Ew",
+                      "name": "Book Div 5",
+                      "fill": "$border",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "U7ahz",
+                      "name": "Book 6",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        16,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "H5JZqW",
+                          "name": "Book Hdr 6",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "vFMcM",
+                              "name": "Book Name 6",
+                              "fill": "$fg",
+                              "content": "Препятствие как путь",
+                              "fontFamily": "Geist",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "HRlBB",
+                              "name": "Book Author 6",
+                              "fill": "$fg",
+                              "content": " — Райан Холидей.",
+                              "fontFamily": "Geist",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "K2oE6f",
+                          "name": "Book Desc 6",
+                          "fill": "$fg-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Прикладной стоицизм на исторических примерах.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Geist",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "jKzaH",
+                      "name": "Book Div 6",
+                      "fill": "$border",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cDkoW",
+                      "name": "Book 7",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        16,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "KBuCw",
+                          "name": "Book Hdr 7",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "a30bH",
+                              "name": "Book Name 7",
+                              "fill": "$fg",
+                              "content": "Проблемы философии",
+                              "fontFamily": "Geist",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "WB8JK",
+                              "name": "Book Author 7",
+                              "fill": "$fg",
+                              "content": " — Бертран Рассел.",
+                              "fontFamily": "Geist",
+                              "fontSize": 16,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "cqaPq",
+                          "name": "Book Desc 7",
+                          "fill": "$fg-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Короткое классическое введение в главные вопросы: что мы можем знать.",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Geist",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "G9w0Mi",
+          "name": "Footer Section",
+          "width": "fill_container",
+          "fill": "$bg-alt",
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "v7B5Xa",
+              "name": "Footer Inner",
+              "width": 1100,
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "Z4HlT",
+                  "name": "Footer Line",
+                  "fill": "$border",
+                  "width": "fill_container",
+                  "height": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "SmCY4",
+                  "name": "Footer Content",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": [
+                    48,
+                    0,
+                    56,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "C6Zr0L",
+                      "name": "Footer Text",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": 520,
+                      "content": "Философия — это не про заучивание имён, а про умение жить осознаннее. Начните с одной идеи сегодня.",
+                      "lineHeight": 1.65,
+                      "fontFamily": "Geist",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "AxriW",
+                      "name": "Footer Link",
+                      "fill": "$accent",
+                      "content": "↑ Наверх",
+                      "fontFamily": "Geist",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "e1rIgF",
+      "x": 2120,
+      "y": -360,
+      "name": "Mobile",
+      "clip": true,
+      "width": 390,
+      "fill": "$bg",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "u0yhd",
+          "name": "Header",
+          "width": "fill_container",
+          "padding": [
+            14,
+            20
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "mkp6h",
+              "name": "Logo",
+              "fill": "$fg",
+              "content": "Зачем философия",
+              "fontFamily": "Playfair Display",
+              "fontSize": 17,
+              "fontWeight": "700"
+            },
+            {
+              "type": "icon",
+              "id": "Bqv9P",
+              "name": "Menu Icon",
+              "width": 24,
+              "height": 24,
+              "icon": "menu",
+              "library": "lucide",
+              "fill": "$fg"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "k57RP",
+          "name": "Header Divider",
+          "width": "fill_container",
+          "height": 1,
+          "fill": "$border"
+        },
+        {
+          "type": "frame",
+          "id": "hn17L",
+          "name": "Hero",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 14,
+          "padding": [
+            48,
+            20,
+            40,
+            20
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "R68K7D",
+              "name": "Hero Title",
+              "fill": "$fg",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Философия — инструмент для жизни, а не пыльный учебник",
+              "lineHeight": 1.15,
+              "fontFamily": "Playfair Display",
+              "fontSize": 36,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "E7650",
+              "name": "Hero Subtitle",
+              "fill": "$fg-muted",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Простые идеи великих мыслителей, которые помогают принимать решения, меньше тревожиться и яснее думать — каждый день.",
+              "fontFamily": "Geist",
+              "fontSize": 16
+            },
+            {
+              "type": "frame",
+              "id": "fYzNq",
+              "name": "CTA Button",
+              "fill": "$accent",
+              "cornerRadius": 4,
+              "padding": [
+                14,
+                28
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "WJb8W",
+                  "name": "CTA Label",
+                  "fill": "#FFFFFF",
+                  "content": "С чего начать",
+                  "fontFamily": "Geist",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "N5AF1K",
+          "name": "Hero Image",
+          "metadata": {
+            "type": "unsplash",
+            "username": "sschusterphotoart",
+            "link": "https://unsplash.com/@sschusterphotoart",
+            "author": "Sebastian Schuster"
+          },
+          "clip": true,
+          "width": "fill_container",
+          "height": 220,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "https://images.unsplash.com/photo-1765814735321-5bab346e83bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODA3NjgwNzh8&ixlib=rb-4.1.0&q=80&w=1080",
+            "mode": "fill"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "u5iWfU",
+          "name": "Section Why",
+          "width": "fill_container",
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": 14,
+          "padding": [
+            48,
+            20
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "cgYYo",
+              "name": "Why Title",
+              "fill": "$fg",
+              "content": "Зачем это вам",
+              "fontFamily": "Playfair Display",
+              "fontSize": 28,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "b5cRLd",
+              "name": "Why Lead",
+              "fill": "$fg-muted",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Философия — это набор рабочих инструментов мышления. Вот что они дают в обычной жизни.",
+              "fontFamily": "Geist",
+              "fontSize": 15
+            },
+            {
+              "type": "frame",
+              "id": "r3RtNM",
+              "name": "Benefits Grid",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 14,
+              "children": [
+                {
+                  "id": "WvFTg",
+                  "type": "ref",
+                  "ref": "AcKhF",
+                  "name": "Критическое мышление",
+                  "width": "fill_container",
+                  "descendants": {
+                    "pzDqB": {
+                      "content": "🔍"
+                    },
+                    "V7ILG": {
+                      "content": "Критическое мышление"
+                    },
+                    "x5nzOy": {
+                      "content": "Учитесь замечать манипуляции, фейки и слабые аргументы."
+                    }
+                  }
+                },
+                {
+                  "id": "OzCAM",
+                  "type": "ref",
+                  "ref": "AcKhF",
+                  "name": "Уверенные решения",
+                  "width": "fill_container",
+                  "descendants": {
+                    "pzDqB": {
+                      "content": "🧭"
+                    },
+                    "V7ILG": {
+                      "content": "Уверенные решения"
+                    },
+                    "x5nzOy": {
+                      "content": "Простые методы, чтобы выбирать без вечных метаний."
+                    }
+                  }
+                },
+                {
+                  "id": "eL2XR",
+                  "type": "ref",
+                  "ref": "AcKhF",
+                  "name": "Меньше тревоги",
+                  "width": "fill_container",
+                  "descendants": {
+                    "pzDqB": {
+                      "content": "🌿"
+                    },
+                    "V7ILG": {
+                      "content": "Меньше тревоги"
+                    },
+                    "x5nzOy": {
+                      "content": "Отделять то, что в вашей власти, от того, что нет."
+                    }
+                  }
+                },
+                {
+                  "id": "AvQvo",
+                  "type": "ref",
+                  "ref": "AcKhF",
+                  "name": "Сильный аргумент в споре",
+                  "width": "fill_container",
+                  "descendants": {
+                    "pzDqB": {
+                      "content": "💬"
+                    },
+                    "V7ILG": {
+                      "content": "Сильный аргумент в споре"
+                    },
+                    "x5nzOy": {
+                      "content": "Говорить по существу, а не на эмоциях."
+                    }
+                  }
+                },
+                {
+                  "id": "wCa1A",
+                  "type": "ref",
+                  "ref": "AcKhF",
+                  "name": "Поиск смысла",
+                  "width": "fill_container",
+                  "descendants": {
+                    "pzDqB": {
+                      "content": "🎯"
+                    },
+                    "V7ILG": {
+                      "content": "Поиск смысла"
+                    },
+                    "x5nzOy": {
+                      "content": "Понять, что для вас по-настоящему важно."
+                    }
+                  }
+                },
+                {
+                  "id": "Z3SqdG",
+                  "type": "ref",
+                  "ref": "AcKhF",
+                  "name": "Полезные привычки",
+                  "width": "fill_container",
+                  "descendants": {
+                    "pzDqB": {
+                      "content": "🧱"
+                    },
+                    "V7ILG": {
+                      "content": "Полезные привычки"
+                    },
+                    "x5nzOy": {
+                      "content": "Как маленькие действия складываются в характер."
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "W4vBDJ",
+          "name": "Section Ideas",
+          "width": "fill_container",
+          "fill": "$bg-alt",
+          "layout": "vertical",
+          "gap": 14,
+          "padding": [
+            48,
+            20
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "v25e4m",
+              "name": "Ideas Title",
+              "fill": "$fg",
+              "content": "Главные идеи за 5 минут",
+              "fontFamily": "Playfair Display",
+              "fontSize": 28,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "OmkkL",
+              "name": "Ideas Lead",
+              "fill": "$fg-muted",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Шесть направлений философии — коротко и сразу о том, что они дают сегодня.",
+              "fontFamily": "Geist",
+              "fontSize": 15
+            },
+            {
+              "type": "frame",
+              "id": "G6uV1n",
+              "name": "Ideas List",
+              "width": "fill_container",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "LIEi8",
+                  "name": "Idea Стоицизм",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": [
+                    20,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "T0viU",
+                      "name": "Name Стоицизм",
+                      "fill": "$accent",
+                      "content": "Стоицизм",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "v7Bi2",
+                      "name": "Desc Стоицизм",
+                      "fill": "$fg",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Управляй своим отношением к тому, что не можешь изменить.",
+                      "fontFamily": "Geist",
+                      "fontSize": 15
+                    },
+                    {
+                      "type": "frame",
+                      "id": "fbvXw",
+                      "name": "Today Стоицизм",
+                      "width": "fill_container",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "X6qAF",
+                          "name": "Today Label Стоицизм",
+                          "fill": "$accent",
+                          "content": "Сегодня: ",
+                          "fontFamily": "Geist",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "lS1L1",
+                          "name": "Today Text Стоицизм",
+                          "fill": "$fg-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "меньше стресса из-за того, что вне вашего контроля.",
+                          "fontFamily": "Geist",
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bQfN8",
+                  "name": "Divider Эпикурейство",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "$border"
+                },
+                {
+                  "type": "frame",
+                  "id": "HppcE",
+                  "name": "Idea Эпикурейство",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": [
+                    20,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "oQmiL",
+                      "name": "Name Эпикурейство",
+                      "fill": "$accent",
+                      "content": "Эпикурейство",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RFJNf",
+                      "name": "Desc Эпикурейство",
+                      "fill": "$fg",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Счастье в простом и умеренном, а не в бесконечном потреблении.",
+                      "fontFamily": "Geist",
+                      "fontSize": 15
+                    },
+                    {
+                      "type": "frame",
+                      "id": "FAjNu",
+                      "name": "Today Эпикурейство",
+                      "width": "fill_container",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "J005xC",
+                          "name": "Today Label Эпикурейство",
+                          "fill": "$accent",
+                          "content": "Сегодня: ",
+                          "fontFamily": "Geist",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "zaEvV",
+                          "name": "Today Text Эпикурейство",
+                          "fill": "$fg-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "здоровое отношение к деньгам, вещам и выгоранию.",
+                          "fontFamily": "Geist",
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jAueO",
+                  "name": "Divider Экзистенциализм",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "$border"
+                },
+                {
+                  "type": "frame",
+                  "id": "fG51n",
+                  "name": "Idea Экзистенциализм",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": [
+                    20,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FtGKN",
+                      "name": "Name Экзистенциализм",
+                      "fill": "$accent",
+                      "content": "Экзистенциализм",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "qY5nZ",
+                      "name": "Desc Экзистенциализм",
+                      "fill": "$fg",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Смысл жизни не выдан заранее — его создаёшь сам через выбор.",
+                      "fontFamily": "Geist",
+                      "fontSize": 15
+                    },
+                    {
+                      "type": "frame",
+                      "id": "IZUF7",
+                      "name": "Today Экзистенциализм",
+                      "width": "fill_container",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "tN3dL",
+                          "name": "Today Label Экзистенциализм",
+                          "fill": "$accent",
+                          "content": "Сегодня: ",
+                          "fontFamily": "Geist",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "KG3A9",
+                          "name": "Today Text Экзистенциализм",
+                          "fill": "$fg-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "ответственность за свою жизнь вместо «плыву по течению».",
+                          "fontFamily": "Geist",
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IVo8X",
+                  "name": "Divider Скептицизм",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "$border"
+                },
+                {
+                  "type": "frame",
+                  "id": "pbMkS",
+                  "name": "Idea Скептицизм",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": [
+                    20,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "UGzWl",
+                      "name": "Name Скептицизм",
+                      "fill": "$accent",
+                      "content": "Скептицизм",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tKK1x",
+                      "name": "Desc Скептицизм",
+                      "fill": "$fg",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Не принимай на веру — проверяй и сомневайся.",
+                      "fontFamily": "Geist",
+                      "fontSize": 15
+                    },
+                    {
+                      "type": "frame",
+                      "id": "uIdmG",
+                      "name": "Today Скептицизм",
+                      "width": "fill_container",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "UiitV",
+                          "name": "Today Label Скептицизм",
+                          "fill": "$accent",
+                          "content": "Сегодня: ",
+                          "fontFamily": "Geist",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "RHG24",
+                          "name": "Today Text Скептицизм",
+                          "fill": "$fg-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "защита от фейков и красивых, но пустых обещаний.",
+                          "fontFamily": "Geist",
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "T0UTqE",
+                  "name": "Divider Утилитаризм",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "$border"
+                },
+                {
+                  "type": "frame",
+                  "id": "kRr7A",
+                  "name": "Idea Утилитаризм",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": [
+                    20,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "gfWnQ",
+                      "name": "Name Утилитаризм",
+                      "fill": "$accent",
+                      "content": "Утилитаризм",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "uoh8r",
+                      "name": "Desc Утилитаризм",
+                      "fill": "$fg",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Хорош тот поступок, что приносит больше пользы большему числу людей.",
+                      "fontFamily": "Geist",
+                      "fontSize": 15
+                    },
+                    {
+                      "type": "frame",
+                      "id": "b25zHX",
+                      "name": "Today Утилитаризм",
+                      "width": "fill_container",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "g1Gku2",
+                          "name": "Today Label Утилитаризм",
+                          "fill": "$accent",
+                          "content": "Сегодня: ",
+                          "fontFamily": "Geist",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ZcADs",
+                          "name": "Today Text Утилитаризм",
+                          "fill": "$fg-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "простой ориентир в решениях с последствиями для других.",
+                          "fontFamily": "Geist",
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "I5ZWH",
+                  "name": "Divider Кантианская этика",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "$border"
+                },
+                {
+                  "type": "frame",
+                  "id": "eRPL0",
+                  "name": "Idea Кантианская этика",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": [
+                    20,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "J915E",
+                      "name": "Name Кантианская этика",
+                      "fill": "$accent",
+                      "content": "Кантианская этика",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "sLNQo",
+                      "name": "Desc Кантианская этика",
+                      "fill": "$fg",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Поступай так, чтобы твоё правило годилось для всех.",
+                      "fontFamily": "Geist",
+                      "fontSize": 15
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ksmK9",
+                      "name": "Today Кантианская этика",
+                      "width": "fill_container",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "popgM",
+                          "name": "Today Label Кантианская этика",
+                          "fill": "$accent",
+                          "content": "Сегодня: ",
+                          "fontFamily": "Geist",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "A0kOZ",
+                          "name": "Today Text Кантианская этика",
+                          "fill": "$fg-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "личный тест на честность: «а что, если так будут делать все?».",
+                          "fontFamily": "Geist",
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "r2LmYi",
+          "name": "Section Philosophers",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 14,
+          "padding": [
+            48,
+            20
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "cfozo",
+              "name": "Phil Title",
+              "fill": "$fg",
+              "content": "Философы и современность",
+              "fontFamily": "Playfair Display",
+              "fontSize": 28,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "Ibi08",
+              "name": "Phil Lead",
+              "fill": "$fg-muted",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Восемь мыслителей и их идеи — переведённые на язык сегодняшних задач.",
+              "fontFamily": "Geist",
+              "fontSize": 15
+            },
+            {
+              "type": "frame",
+              "id": "cfDDK",
+              "name": "Philosophers Grid",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 14,
+              "children": [
+                {
+                  "id": "aR1Wh",
+                  "type": "ref",
+                  "ref": "RvwN3",
+                  "name": "Сократ",
+                  "width": "fill_container",
+                  "descendants": {
+                    "z1yofm": {
+                      "content": "Сократ"
+                    },
+                    "N4Qhj": {
+                      "content": "Афины, V в. до н. э."
+                    },
+                    "BeeY0": {
+                      "content": "Задавай вопросы и не принимай ничего на веру просто потому, что «так говорят»."
+                    },
+                    "h4qcm": {
+                      "content": "Сегодня: "
+                    },
+                    "mt2Tg": {
+                      "content": "перед тем как поверить новости или рекламе, спросите — откуда это известно и кому это выгодно."
+                    }
+                  }
+                },
+                {
+                  "id": "jTC5f",
+                  "type": "ref",
+                  "ref": "RvwN3",
+                  "name": "Марк Аврелий",
+                  "width": "fill_container",
+                  "descendants": {
+                    "z1yofm": {
+                      "content": "Марк Аврелий"
+                    },
+                    "N4Qhj": {
+                      "content": "Рим, II в."
+                    },
+                    "BeeY0": {
+                      "content": "Различай, что в твоей власти, а что нет, и трать силы только на первое."
+                    },
+                    "h4qcm": {
+                      "content": "Сегодня: "
+                    },
+                    "mt2Tg": {
+                      "content": "застряли в пробке или задержали рейс — направьте внимание на то, что реально можете сделать."
+                    }
+                  }
+                },
+                {
+                  "id": "HTRy1",
+                  "type": "ref",
+                  "ref": "RvwN3",
+                  "name": "Эпикур",
+                  "width": "fill_container",
+                  "descendants": {
+                    "z1yofm": {
+                      "content": "Эпикур"
+                    },
+                    "N4Qhj": {
+                      "content": "Афины, IV–III в. до н. э."
+                    },
+                    "BeeY0": {
+                      "content": "Для счастья нужно меньше, чем кажется; радость — в простом."
+                    },
+                    "h4qcm": {
+                      "content": "Сегодня: "
+                    },
+                    "mt2Tg": {
+                      "content": "прежде чем купить вещь «для счастья», спросите — станете ли вы от неё счастливее на самом деле."
+                    }
+                  }
+                },
+                {
+                  "id": "So0of",
+                  "type": "ref",
+                  "ref": "RvwN3",
+                  "name": "Аристотель",
+                  "width": "fill_container",
+                  "descendants": {
+                    "z1yofm": {
+                      "content": "Аристотель"
+                    },
+                    "N4Qhj": {
+                      "content": "Афины, IV в. до н. э."
+                    },
+                    "BeeY0": {
+                      "content": "Добродетель — это привычка, а не разовый порыв; ищи «золотую середину»."
+                    },
+                    "h4qcm": {
+                      "content": "Сегодня: "
+                    },
+                    "mt2Tg": {
+                      "content": "хотите изменить себя — меняйте маленькие ежедневные действия, а не ждите вдохновения."
+                    }
+                  }
+                },
+                {
+                  "id": "VVghD",
+                  "type": "ref",
+                  "ref": "RvwN3",
+                  "name": "Сенека",
+                  "width": "fill_container",
+                  "descendants": {
+                    "z1yofm": {
+                      "content": "Сенека"
+                    },
+                    "N4Qhj": {
+                      "content": "Рим, I в."
+                    },
+                    "BeeY0": {
+                      "content": "Время — самый ценный и невосполнимый ресурс, важнее денег."
+                    },
+                    "h4qcm": {
+                      "content": "Сегодня: "
+                    },
+                    "mt2Tg": {
+                      "content": "прежде чем сказать «да» новой задаче, спросите — стоит ли она вашего времени."
+                    }
+                  }
+                },
+                {
+                  "id": "z9CA6",
+                  "type": "ref",
+                  "ref": "RvwN3",
+                  "name": "Иммануил Кант",
+                  "width": "fill_container",
+                  "descendants": {
+                    "z1yofm": {
+                      "content": "Иммануил Кант"
+                    },
+                    "N4Qhj": {
+                      "content": "Кёнигсберг, XVIII в."
+                    },
+                    "BeeY0": {
+                      "content": "Поступай так, чтобы твоё правило могло стать законом для всех."
+                    },
+                    "h4qcm": {
+                      "content": "Сегодня: "
+                    },
+                    "mt2Tg": {
+                      "content": "сомневаетесь, честно ли поступаете — представьте, что так делают все: нравится результат?"
+                    }
+                  }
+                },
+                {
+                  "id": "B6TtM1",
+                  "type": "ref",
+                  "ref": "RvwN3",
+                  "name": "Фридрих Ницше",
+                  "width": "fill_container",
+                  "descendants": {
+                    "z1yofm": {
+                      "content": "Фридрих Ницше"
+                    },
+                    "N4Qhj": {
+                      "content": "Германия, XIX в."
+                    },
+                    "BeeY0": {
+                      "content": "Не жди готовых ценностей — создавай свои и прими свою судьбу."
+                    },
+                    "h4qcm": {
+                      "content": "Сегодня: "
+                    },
+                    "mt2Tg": {
+                      "content": "не сравнивайте свою жизнь с чужими лентами — решите сами, что для вас успех."
+                    }
+                  }
+                },
+                {
+                  "id": "D3wJad",
+                  "type": "ref",
+                  "ref": "RvwN3",
+                  "name": "Альбер Камю",
+                  "width": "fill_container",
+                  "descendants": {
+                    "z1yofm": {
+                      "content": "Альбер Камю"
+                    },
+                    "N4Qhj": {
+                      "content": "Франция, XX в."
+                    },
+                    "BeeY0": {
+                      "content": "Жизнь не имеет готового смысла, но мы создаём его сами через выбор и действие."
+                    },
+                    "h4qcm": {
+                      "content": "Сегодня: "
+                    },
+                    "mt2Tg": {
+                      "content": "чувство бессмысленности — повод не сдаться, а выбрать, ради чего вставать по утрам."
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Ofu9m",
+          "name": "Section Quotes",
+          "width": "fill_container",
+          "fill": "$fg",
+          "layout": "vertical",
+          "gap": 14,
+          "padding": [
+            48,
+            20
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "A7oE0H",
+              "name": "Quotes Title",
+              "fill": "$bg",
+              "content": "Говорят современники",
+              "fontFamily": "Playfair Display",
+              "fontSize": 28,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "dwjBh",
+              "name": "Quotes Lead",
+              "fill": "#B8B2A6",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Что о пользе философии и умения мыслить говорят сегодняшние публичные люди.",
+              "fontFamily": "Geist",
+              "fontSize": 15
+            },
+            {
+              "type": "frame",
+              "id": "in0RI",
+              "name": "Quotes List",
+              "width": "fill_container",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "hTGSo",
+                  "name": "Quote 1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    20,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "D2nfyj",
+                      "name": "Quote Text 1",
+                      "fill": "$bg",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "«Философию нужно не убирать из учебных программ… а наоборот, этому нужно специально учить. Люди должны учиться думать.»",
+                      "lineHeight": 1.4,
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Hx9YW",
+                      "name": "Quote Author 1",
+                      "fill": "#D4CFC4",
+                      "content": "Татьяна Черниговская, нейролингвист, профессор СПбГУ",
+                      "fontFamily": "Geist",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "rERpL",
+                      "name": "Quote Source 1",
+                      "fill": "#8A8478",
+                      "content": "«Гамбургский счёт» (ОТР)",
+                      "fontFamily": "Geist Mono",
+                      "fontSize": 12
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "knV99",
+                  "name": "Quote Divider 2",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "#4A4540"
+                },
+                {
+                  "type": "frame",
+                  "id": "cA9K4",
+                  "name": "Quote 2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    20,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "rwlf7",
+                      "name": "Quote Text 2",
+                      "fill": "$bg",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "«Умение думать — это предельно практично.»",
+                      "lineHeight": 1.4,
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "dpZ8L",
+                      "name": "Quote Author 2",
+                      "fill": "#D4CFC4",
+                      "content": "Полина Шубина, преподаватель философии (САФУ)",
+                      "fontFamily": "Geist",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "YVNMK",
+                      "name": "Quote Source 2",
+                      "fill": "#8A8478",
+                      "content": "Arctic Vector (САФУ), 2021",
+                      "fontFamily": "Geist Mono",
+                      "fontSize": 12
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Ietrw",
+                  "name": "Quote Divider 3",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "#4A4540"
+                },
+                {
+                  "type": "frame",
+                  "id": "KwHsr",
+                  "name": "Quote 3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    20,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qOYKx",
+                      "name": "Quote Text 3",
+                      "fill": "$bg",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "«Технология в союзе с гуманитарными науками и искусствами даёт результат, от которого поёт сердце.»",
+                      "lineHeight": 1.4,
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ciwzQ",
+                      "name": "Quote Author 3",
+                      "fill": "#D4CFC4",
+                      "content": "Стив Джобс, сооснователь Apple",
+                      "fontFamily": "Geist",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "dGAV5",
+                      "name": "Quote Source 3",
+                      "fill": "#8A8478",
+                      "content": "презентация iPad 2, 2011 (Harvard Business Review)",
+                      "fontFamily": "Geist Mono",
+                      "fontSize": 12
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ICf66",
+          "name": "Section Books",
+          "width": "fill_container",
+          "fill": "$surface",
+          "layout": "vertical",
+          "gap": 14,
+          "padding": [
+            48,
+            20
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "N6IoMO",
+              "name": "Books Title",
+              "fill": "$fg",
+              "content": "С чего начать",
+              "fontFamily": "Playfair Display",
+              "fontSize": 28,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "GDOGQ",
+              "name": "Books Lead",
+              "fill": "$fg-muted",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Доступные книги для новичков — без академической зауми.",
+              "fontFamily": "Geist",
+              "fontSize": 15
+            },
+            {
+              "type": "frame",
+              "id": "n8IIPg",
+              "name": "Books List",
+              "width": "fill_container",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "M3rctb",
+                  "name": "Book Мир Софии",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    14,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "y1dIT",
+                      "name": "Book Title Row Мир Софии",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OBZrU",
+                          "name": "Book Name Мир Софии",
+                          "fill": "$fg",
+                          "content": "Мир Софии",
+                          "fontFamily": "Geist",
+                          "fontSize": 15,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Rk6V7",
+                          "name": "Book Author Мир Софии",
+                          "fill": "$fg",
+                          "content": " — Юстейн Гордер.",
+                          "fontFamily": "Geist",
+                          "fontSize": 15
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "OCxGt",
+                      "name": "Book Desc Мир Софии",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Вся история западной философии в форме увлекательного романа — самое мягкое введение «с нуля».",
+                      "fontFamily": "Geist",
+                      "fontSize": 14
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "O8sq8",
+                  "name": "Book Divider 2",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "$border"
+                },
+                {
+                  "type": "frame",
+                  "id": "iIDVv",
+                  "name": "Book Краткая история философии",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    14,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Xlgqa",
+                      "name": "Book Title Row Краткая история философии",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "wMKKh",
+                          "name": "Book Name Краткая история философии",
+                          "fill": "$fg",
+                          "content": "Краткая история философии",
+                          "fontFamily": "Geist",
+                          "fontSize": 15,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Y7lTpA",
+                          "name": "Book Author Краткая история философии",
+                          "fill": "$fg",
+                          "content": " — Найджел Уорбертон.",
+                          "fontFamily": "Geist",
+                          "fontSize": 15
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "r3IdgZ",
+                      "name": "Book Desc Краткая история философии",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "40 коротких глав о ключевых философах от Сократа до наших дней.",
+                      "fontFamily": "Geist",
+                      "fontSize": 14
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "j1qSgw",
+                  "name": "Book Divider 3",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "$border"
+                },
+                {
+                  "type": "frame",
+                  "id": "EZm3l",
+                  "name": "Book Философия. Краткий курс",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    14,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "rbDbP",
+                      "name": "Book Title Row Философия. Краткий курс",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kwxmm",
+                          "name": "Book Name Философия. Краткий курс",
+                          "fill": "$fg",
+                          "content": "Философия. Краткий курс",
+                          "fontFamily": "Geist",
+                          "fontSize": 15,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "h4Ue0",
+                          "name": "Book Author Философия. Краткий курс",
+                          "fill": "$fg",
+                          "content": " — Пол Клейнман.",
+                          "fontFamily": "Geist",
+                          "fontSize": 15
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "s0OmQ",
+                      "name": "Book Desc Философия. Краткий курс",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Понятный справочник-обзор главных мыслителей, течений и понятий.",
+                      "fontFamily": "Geist",
+                      "fontSize": 14
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UDXjD",
+                  "name": "Book Divider 4",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "$border"
+                },
+                {
+                  "type": "frame",
+                  "id": "WVdBU",
+                  "name": "Book Утешение философией",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    14,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "DTCPd",
+                      "name": "Book Title Row Утешение философией",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "JokNN",
+                          "name": "Book Name Утешение философией",
+                          "fill": "$fg",
+                          "content": "Утешение философией",
+                          "fontFamily": "Geist",
+                          "fontSize": 15,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "M6gso5",
+                          "name": "Book Author Утешение философией",
+                          "fill": "$fg",
+                          "content": " — Ален де Боттон.",
+                          "fontFamily": "Geist",
+                          "fontSize": 15
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "T2pE2W",
+                      "name": "Book Desc Утешение философией",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Как идеи философов помогают в реальных трудностях.",
+                      "fontFamily": "Geist",
+                      "fontSize": 14
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "hN7qq",
+                  "name": "Book Divider 5",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "$border"
+                },
+                {
+                  "type": "frame",
+                  "id": "OezXu",
+                  "name": "Book Как быть стоиком",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    14,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "EhQcV",
+                      "name": "Book Title Row Как быть стоиком",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "J8eP2",
+                          "name": "Book Name Как быть стоиком",
+                          "fill": "$fg",
+                          "content": "Как быть стоиком",
+                          "fontFamily": "Geist",
+                          "fontSize": 15,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "V81j9",
+                          "name": "Book Author Как быть стоиком",
+                          "fill": "$fg",
+                          "content": " — Массимо Пильуччи.",
+                          "fontFamily": "Geist",
+                          "fontSize": 15
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "XXPQa",
+                      "name": "Book Desc Как быть стоиком",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Доступное введение в стоицизм: как управлять эмоциями и спокойнее относиться к жизни.",
+                      "fontFamily": "Geist",
+                      "fontSize": 14
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qegog",
+                  "name": "Book Divider 6",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "$border"
+                },
+                {
+                  "type": "frame",
+                  "id": "Z7zii",
+                  "name": "Book Препятствие как путь",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    14,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "A5ufZ",
+                      "name": "Book Title Row Препятствие как путь",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "pJyJO",
+                          "name": "Book Name Препятствие как путь",
+                          "fill": "$fg",
+                          "content": "Препятствие как путь",
+                          "fontFamily": "Geist",
+                          "fontSize": 15,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "W4Zya",
+                          "name": "Book Author Препятствие как путь",
+                          "fill": "$fg",
+                          "content": " — Райан Холидей.",
+                          "fontFamily": "Geist",
+                          "fontSize": 15
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "b8JzS",
+                      "name": "Book Desc Препятствие как путь",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Прикладной стоицизм на исторических примерах.",
+                      "fontFamily": "Geist",
+                      "fontSize": 14
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "tbdXD",
+                  "name": "Book Divider 7",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "$border"
+                },
+                {
+                  "type": "frame",
+                  "id": "V6yxf",
+                  "name": "Book Проблемы философии",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    14,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "PMKIr",
+                      "name": "Book Title Row Проблемы философии",
+                      "width": "fill_container",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "TTRd8",
+                          "name": "Book Name Проблемы философии",
+                          "fill": "$fg",
+                          "content": "Проблемы философии",
+                          "fontFamily": "Geist",
+                          "fontSize": 15,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "fnz30",
+                          "name": "Book Author Проблемы философии",
+                          "fill": "$fg",
+                          "content": " — Бертран Рассел.",
+                          "fontFamily": "Geist",
+                          "fontSize": 15
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "So3UQ",
+                      "name": "Book Desc Проблемы философии",
+                      "fill": "$fg-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Короткое классическое введение в главные вопросы: что мы можем знать.",
+                      "fontFamily": "Geist",
+                      "fontSize": 14
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "yEu7j",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "$bg-alt",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            40,
+            20
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "a1A8WE",
+              "name": "Footer Divider",
+              "width": "fill_container",
+              "height": 1,
+              "fill": "$border"
+            },
+            {
+              "type": "text",
+              "id": "RvUmT",
+              "name": "Footer Text",
+              "fill": "$fg-muted",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Философия — это не про заучивание имён, а про умение жить осознаннее. Начните с одной идеи сегодня.",
+              "fontFamily": "Geist",
+              "fontSize": 14
+            },
+            {
+              "type": "text",
+              "id": "oh8Za",
+              "name": "Footer Link",
+              "fill": "$accent",
+              "content": "↑ Наверх",
+              "fontFamily": "Geist",
+              "fontSize": 14,
+              "fontWeight": "500"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "accent": {
+      "type": "color",
+      "value": "#7D6B3D"
+    },
+    "bg": {
+      "type": "color",
+      "value": "#F5F2E9"
+    },
+    "border": {
+      "type": "color",
+      "value": "#DCD8CB"
+    },
+    "surface": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "accent-dark": {
+      "type": "color",
+      "value": "#4A3F24"
+    },
+    "bg-alt": {
+      "type": "color",
+      "value": "#E8E4D8"
+    },
+    "fg": {
+      "type": "color",
+      "value": "#2D2926"
+    },
+    "fg-muted": {
+      "type": "color",
+      "value": "#5E5954"
+    },
+    "white": {
+      "type": "color",
+      "value": "#FFFFFF"
+    }
+  },
+  "imports": {
+    "H": "pencil:shadcn.lib.pen"
+  }
+}
